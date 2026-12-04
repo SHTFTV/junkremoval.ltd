@@ -1,10 +1,10 @@
 {
   "site": "junkremoval.ltd",
   "role": "supervisor",
-  "observedAt": "2026-12-04T06:54:28.442770+00:00",
+  "observedAt": "2026-12-04T15:38:36.040578+00:00",
   "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/47284975682",
-  "observerSourceCommit": "ea5b49ef97fa69be00175bf022a2ebab55675894",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/47367033034",
+  "observerSourceCommit": "ad7fcb9c2dbfbfc037f7adb297b75fe4d5fd8c11",
   "actorId": "junkremoval-supervisor",
   "executionProvider": "github",
   "loadedRevision": "junkremoval-supervisor-v1",
@@ -80,10 +80,10 @@
     },
     {
       "id": "worker-native",
-      "passed": true,
+      "passed": false,
       "detail": {
         "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/47284601028",
-        "fresh": true,
+        "fresh": false,
         "event": "schedule"
       }
     },
@@ -131,7 +131,7 @@
       "id": "deployed-public-source",
       "passed": true,
       "detail": {
-        "deploymentSourceCommit": "ea5b49ef97fa69be00175bf022a2ebab55675894",
+        "deploymentSourceCommit": "ad7fcb9c2dbfbfc037f7adb297b75fe4d5fd8c11",
         "comparedInputCount": 61
       }
     },
@@ -139,8 +139,8 @@
       "id": "deployment-source",
       "passed": true,
       "detail": {
-        "actualDeploymentSourceCommit": "ea5b49ef97fa69be00175bf022a2ebab55675894",
-        "checkoutCommit": "ea5b49ef97fa69be00175bf022a2ebab55675894",
+        "actualDeploymentSourceCommit": "ad7fcb9c2dbfbfc037f7adb297b75fe4d5fd8c11",
+        "checkoutCommit": "ad7fcb9c2dbfbfc037f7adb297b75fe4d5fd8c11",
         "actualGitAncestry": true,
         "deployedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/47284601028",
         "expectedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/47284601028"
