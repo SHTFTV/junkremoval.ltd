@@ -11,25 +11,25 @@
       "sha256": "a62972a5e7ecec320b2aa5aca725a8f9dadd017bb687ba75eff14789920697a4",
       "hashAlgorithm": "visible-text-v1",
       "textCharacters": 35125,
-      "observedAt": "2026-12-09T04:50:39.184230+00:00"
+      "observedAt": "2026-12-09T21:13:31.116643+00:00"
     },
     "https://www.gov.scot/publications/duty-care-code-practice-managing-controlled-waste/pages/8/": {
       "sha256": "f454ef9e7e8527b68d6306aac13545687508bb73953f7e7fcb23a371c10b41c4",
       "hashAlgorithm": "visible-text-v1",
       "textCharacters": 2701,
-      "observedAt": "2026-12-09T04:50:39.184230+00:00"
+      "observedAt": "2026-12-09T21:13:31.116643+00:00"
     },
     "https://www.epa.nsw.gov.au/Your-environment/Waste/transporting-waste": {
       "sha256": "cc15c6284bb25b42833fa285c0e8dfabb79d82c13e4f4756b694ec7bfd940744",
       "hashAlgorithm": "visible-text-v1",
       "textCharacters": 5166,
-      "observedAt": "2026-12-09T04:50:39.184230+00:00"
+      "observedAt": "2026-12-09T21:13:31.116643+00:00"
     },
     "https://www150.statcan.gc.ca/n1/daily-quotidien/250404/dq250404b-eng.htm": {
       "sha256": "f758af5984f757a53cd4236d85ee800e1f243d5bdc17a25ed7044d9518d6156d",
       "hashAlgorithm": "visible-text-v1",
       "textCharacters": 2461,
-      "observedAt": "2026-12-09T04:50:39.184230+00:00"
+      "observedAt": "2026-12-09T21:13:31.116643+00:00"
     }
   },
   "tasks": [
@@ -61,10 +61,16 @@
       "reason": "Primary visible authority text changed. Inspect the actual substantive change before any article update."
     }
   ],
-  "retries": {},
-  "lease": {
-    "runId": "48406614470",
-    "expiresAt": "2026-12-09T21:33:28.706471+00:00"
+  "retries": {
+    "https://www2.gov.bc.ca/gov/content/environment/waste-management/hazardous-waste/transporting-hazardous-waste/manifests": {
+      "consecutiveFailures": 1,
+      "lastAttemptAt": "2026-12-09T21:13:31.116643+00:00",
+      "nextEligibleAt": "2026-12-09T21:43:31.116643+00:00",
+      "error": "/usr/lib/python3.14/http/client.py\", line 305, in _read_status\n    raise RemoteDisconnected(\"Remote end closed connection without\"\n                             \" response\")\nhttp.client.RemoteDisconnected: Remote end closed connection without response",
+      "status": "retry-pending",
+      "transportVersion": 4
+    }
   },
-  "lastRunAt": "2026-12-09T04:50:39.184230+00:00"
+  "lease": null,
+  "lastRunAt": "2026-12-09T21:13:31.116643+00:00"
 }
