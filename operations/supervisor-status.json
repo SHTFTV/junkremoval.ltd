@@ -1,17 +1,17 @@
 {
   "site": "junkremoval.ltd",
   "role": "supervisor",
-  "observedAt": "2026-12-12T20:16:46.133173+00:00",
+  "observedAt": "2026-12-13T08:56:30.233156+00:00",
   "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49021239454",
-  "observerSourceCommit": "3089ccc2924eff97682d27eec95ed154af696866",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49089808244",
+  "observerSourceCommit": "c2e86cb85f565c49557bbb101faf3111db24706c",
   "actorId": "junkremoval-supervisor",
   "executionProvider": "github",
   "loadedRevision": "junkremoval-supervisor-v1",
   "loadedHash": "2f33d59fd5c7eea9ac7c96d99441408c4ffc70f27baf919843a74956a55a0c62",
   "pageQualityVersion": 1,
-  "checkedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48988071784",
-  "checkedVisualRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48989114778",
+  "checkedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49076822314",
+  "checkedVisualRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49077542391",
   "actualSourceApiDeploymentPublicationChecks": true,
   "status": "held",
   "checks": [
@@ -20,10 +20,10 @@
       "passed": true,
       "detail": {
         "passed": true,
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48988071784",
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49076822314",
         "providerStatus": "completed",
         "conclusion": "success",
-        "head": "958d48fe5b92c903d34d962565237c2dfe3e6977",
+        "head": "76a7f27f94f8879f95dd95d44064c8d3be34ad5d",
         "event": "schedule",
         "workflow": ".github/workflows/source-monitor.yml"
       }
@@ -33,10 +33,10 @@
       "passed": true,
       "detail": {
         "passed": true,
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48989114778",
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49077542391",
         "providerStatus": "completed",
         "conclusion": "success",
-        "head": "2234128207957fdc3ef720dee21d957e6781b4b7",
+        "head": "8eae6219f3315da439f849767b541b45caed694a",
         "event": "schedule",
         "workflow": ".github/workflows/visual-supervisor.yml"
       }
@@ -67,7 +67,7 @@
       "passed": true,
       "detail": {
         "rolePolicy": "worker.json",
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48988071784"
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49076822314"
       }
     },
     {
@@ -75,14 +75,14 @@
       "passed": true,
       "detail": {
         "rolePolicy": "visual-checker.json",
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48989114778"
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49077542391"
       }
     },
     {
       "id": "worker-native",
       "passed": true,
       "detail": {
-        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48988071784",
+        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49076822314",
         "fresh": true,
         "event": "schedule"
       }
@@ -99,7 +99,7 @@
       "id": "visual",
       "passed": false,
       "detail": {
-        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48989114778",
+        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49077542391",
         "status": "held",
         "renderReviewVerified": false
       }
@@ -116,7 +116,7 @@
     {
       "id": "canonical-homepage",
       "passed": false,
-      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+      "detail": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "id": "api-sot",
@@ -131,7 +131,7 @@
       "id": "deployed-public-source",
       "passed": true,
       "detail": {
-        "deploymentSourceCommit": "3089ccc2924eff97682d27eec95ed154af696866",
+        "deploymentSourceCommit": "c2e86cb85f565c49557bbb101faf3111db24706c",
         "comparedInputCount": 61
       }
     },
@@ -139,11 +139,11 @@
       "id": "deployment-source",
       "passed": true,
       "detail": {
-        "actualDeploymentSourceCommit": "3089ccc2924eff97682d27eec95ed154af696866",
-        "checkoutCommit": "3089ccc2924eff97682d27eec95ed154af696866",
+        "actualDeploymentSourceCommit": "c2e86cb85f565c49557bbb101faf3111db24706c",
+        "checkoutCommit": "c2e86cb85f565c49557bbb101faf3111db24706c",
         "actualGitAncestry": true,
-        "deployedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48988071784",
-        "expectedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/48988071784"
+        "deployedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49076822314",
+        "expectedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49076822314"
       }
     },
     {
