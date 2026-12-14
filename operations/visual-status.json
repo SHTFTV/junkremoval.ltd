@@ -1,10 +1,10 @@
 {
   "site": "junkremoval.ltd",
   "role": "visual-checker",
-  "observedAt": "2026-12-13T22:19:10.750Z",
+  "observedAt": "2026-12-14T10:13:10.902Z",
   "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49171533031",
-  "observerSourceCommit": "13b44b5c18cc6e00910fe94b8b922907b2fd8b16",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49262407282",
+  "observerSourceCommit": "76c89c7921a01477ec78c6e9e0321824f1ad01c7",
   "executionProvider": "github",
   "actorId": "junkremoval-visual-checker",
   "loadedRevision": "junkremoval-visual-checker-v1",
@@ -116,7 +116,7 @@
           14
         ]
       },
-      "imageDigest": "049c21ffc99e316a0afe3258e4ecf18b84602ef6f0a6b56216e64cce8766fa9a",
+      "imageDigest": "dd4d151cea569d0d56e3cc895ca8f4fd96b2a572899a9ca11cbf8fb1d198ada1",
       "renderPath": "operations/visual/desktop-_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_.jpg"
     },
@@ -292,7 +292,7 @@
           16
         ]
       },
-      "imageDigest": "3281d286538d9ba681a5d9ae86bfd43e9e648879d5501b7af957f0d1cf1fc126",
+      "imageDigest": "f6e48cf61eede804c87acaba4f642867e67c456a70159b900d61251f84be5ff7",
       "renderPath": "operations/visual/desktop-_guides_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_guides_.jpg"
     },
@@ -387,7 +387,7 @@
           14
         ]
       },
-      "imageDigest": "908ff9b7db775a48a77e22b28b37a48fe1119904f443a6605d2923e6ad0e96dc",
+      "imageDigest": "ddb54e8b19a5977c116c6ad8ee749b57056a8d89dd8b0161f8126893f7398e0e",
       "renderPath": "operations/visual/desktop-_guides_choosing_junk_removal_truck_trailer_hooklift_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_guides_choosing_junk_removal_truck_trailer_hooklift_.jpg"
     },
@@ -419,7 +419,7 @@
           16
         ]
       },
-      "imageDigest": "9c74d5e479dd09d8f2523e16ec2f2c9188b03ba790b4490497dc41c6aed849d1",
+      "imageDigest": "41e0581a87f99076ac424bb9af12984d12be2c18886786fab8c8b5d36aaf5280",
       "renderPath": "operations/visual/desktop-_planner_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_planner_.jpg"
     },
@@ -519,7 +519,7 @@
           14
         ]
       },
-      "imageDigest": "82a53f5d074cb1071c0bbd2e04188f375897352c419c8d168988ec0c78c26099",
+      "imageDigest": "410139a2d91361a53d7626af3eebb1e66b7105aed0482e2648599dee3740b733",
       "renderPath": "operations/visual/phone-_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/phone-_.jpg"
     },
@@ -695,7 +695,7 @@
           16
         ]
       },
-      "imageDigest": "6183cf9d307fa33cb0486ffd92cddc78765a1dae2caae69d34f8ec828acd8161",
+      "imageDigest": "1232dabd8b1641056bb802d277bb3513528b90f107feb5bb6e84ce8457ebd58c",
       "renderPath": "operations/visual/phone-_guides_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/phone-_guides_.jpg"
     },
@@ -790,7 +790,7 @@
           14
         ]
       },
-      "imageDigest": "e639dd34795a7e0eb26ec26db48a9d2e81fe04afef46043a5597653ac377c0a1",
+      "imageDigest": "0d13fb8eb02b6e9f265532482c472076bd79c981ad94082325d23c16d4497863",
       "renderPath": "operations/visual/phone-_guides_choosing_junk_removal_truck_trailer_hooklift_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/phone-_guides_choosing_junk_removal_truck_trailer_hooklift_.jpg"
     },
@@ -822,7 +822,7 @@
           16
         ]
       },
-      "imageDigest": "8fadb04f6ef99f8bf60d390f727e04fc6a9b2b1bf79b79bd6c55b0784b8b3ccc",
+      "imageDigest": "496ff92a69ed665e9b883dbc7f6599668224615d5c54b2707c8e0bc1952d02e2",
       "renderPath": "operations/visual/phone-_planner_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/phone-_planner_.jpg"
     }
