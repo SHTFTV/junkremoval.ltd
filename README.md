@@ -8,6 +8,6 @@ Static source in the repository root, deployed to Vercel project `prj_sYtdymBvXB
 
 ## Content and operations
 
-16 sourced guides, each over 2,000 body words; original clearly labelled editorial illustrations; a browser-only downloadable clearout planner. `site-sot.json` is the canonical site scope; `publication-status.json` records post metadata; `role-evidence.json` remains red until actual unattended receipts are verified. No unattended publisher or independent watchdog is claimed by this build.
+17 sourced guides, each over 2,000 body words; original clearly labelled editorial illustrations; a browser-only downloadable clearout planner. `site-sot.json` is the canonical site scope; `publication-status.json` records post metadata; `role-evidence.json` remains red until actual unattended receipts are verified. No unattended publisher or independent watchdog is claimed by this build.
 
 Contributions use the public GitHub issue form. Do not submit private customer information. No commercial intake or booking form exists.

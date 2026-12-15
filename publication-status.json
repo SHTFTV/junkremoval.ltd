@@ -5,6 +5,14 @@
   "format": "longform-editorial",
   "posts": [
     {
+      "slug": "after-the-holidays-clearout-canada",
+      "title": "After the holidays: a clearout plan for trees, packaging, old gadgets and batteries",
+      "image": "/assets/after-the-holidays-clearout-canada.png",
+      "bodyWordCount": 2348,
+      "publishedAt": "2026-12-15T23:05:59+00:00",
+      "url": "https://junkremoval.ltd/guides/after-the-holidays-clearout-canada/"
+    },
+    {
       "slug": "plan-a-house-cleanout",
       "title": "Plan a house cleanout without losing the things that matter",
       "image": "/assets/plan-a-house-cleanout.png",
@@ -86,7 +94,7 @@
     },
     {
       "slug": "property-manager-cleanout-scope",
-      "title": "A property manager\u2019s cleanout scope: from possession to handover",
+      "title": "A property manager’s cleanout scope: from possession to handover",
       "image": "/assets/property-manager-cleanout-scope.png",
       "bodyWordCount": 2025,
       "publishedAt": "2026-11-12T18:59:56.571470+00:00",
