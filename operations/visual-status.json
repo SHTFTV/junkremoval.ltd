@@ -1,10 +1,10 @@
 {
   "site": "junkremoval.ltd",
   "role": "visual-checker",
-  "observedAt": "2026-12-15T07:56:29.953Z",
-  "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49492414339",
-  "observerSourceCommit": "768e3ca0cd3327a504064d1c5c18795029b4521b",
+  "observedAt": "2026-12-15T23:07:52.147Z",
+  "event": "push",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49670391662",
+  "observerSourceCommit": "86ab9f8aeb1a6fd942c4d6bf442296b5b3823ee8",
   "executionProvider": "github",
   "actorId": "junkremoval-visual-checker",
   "loadedRevision": "junkremoval-visual-checker-v1",
@@ -12,11 +12,12 @@
   "pageQualityVersion": 1,
   "scope": "Actual public preview renders while canonical DNS is incomplete; never canonical-domain proof",
   "status": "held",
-  "automatedChecksPassed": true,
+  "automatedChecksPassed": false,
   "distinctMetadata": true,
   "renderReviewVerified": false,
   "reviewedBy": null,
   "holdReasons": [
+    "AUTOMATED_RENDER_CHECK_FAILED",
     "ACTUAL_IMAGE_CROP_READABILITY_REVIEW_REQUIRED"
   ],
   "reports": [
@@ -43,6 +44,14 @@
             "alt": "Original editorial illustration of furniture, cartons and a clearout checklist",
             "decorative": false,
             "fit": "contain"
+          },
+          {
+            "src": "https://junkremoval-ltd.vercel.app/assets/after-the-holidays-clearout-canada.png",
+            "loaded": true,
+            "altPresent": true,
+            "alt": "Original editorial illustration for After the holidays: a clearout plan for trees, packaging, old gadgets and batteries",
+            "decorative": false,
+            "fit": "cover"
           },
           {
             "src": "https://junkremoval-ltd.vercel.app/assets/plan-a-house-cleanout.png",
@@ -109,6 +118,7 @@
           14,
           14,
           14,
+          14,
           19,
           14,
           14,
@@ -116,14 +126,16 @@
           14
         ]
       },
-      "imageDigest": "412b0cd969fbe96da906e723a85f36220773725520adb9648ae7f7e612df90f5",
+      "imageDigest": "931f5ec19524bdfe7fa3c0d2be2f94d54b852f66083eef69c91fdf500aa518db",
       "renderPath": "operations/visual/desktop-_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_.jpg"
     },
     {
       "device": "desktop",
       "url": "https://junkremoval-ltd.vercel.app/guides/",
-      "errors": [],
+      "errors": [
+        "GUIDE_SEARCH_FAILED"
+      ],
       "checks": {
         "overflow": false,
         "h1": 1,
@@ -135,6 +147,14 @@
             "alt": "",
             "decorative": true,
             "fit": "fill"
+          },
+          {
+            "src": "https://junkremoval-ltd.vercel.app/assets/after-the-holidays-clearout-canada.png",
+            "loaded": true,
+            "altPresent": true,
+            "alt": "Original editorial illustration for After the holidays: a clearout plan for trees, packaging, old gadgets and batteries",
+            "decorative": false,
+            "fit": "cover"
           },
           {
             "src": "https://junkremoval-ltd.vercel.app/assets/plan-a-house-cleanout.png",
@@ -289,10 +309,11 @@
           14,
           14,
           14,
+          14,
           16
         ]
       },
-      "imageDigest": "f6e48cf61eede804c87acaba4f642867e67c456a70159b900d61251f84be5ff7",
+      "imageDigest": "1ceff0813a94a62c151b06b5249dcafc71f5c97a66636eeb260f43d35b22ff4e",
       "renderPath": "operations/visual/desktop-_guides_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_guides_.jpg"
     },
@@ -387,7 +408,7 @@
           14
         ]
       },
-      "imageDigest": "32408048e708ca739c3395eca42a81568301b42b9f766d8e197747794c9fbab9",
+      "imageDigest": "ddb54e8b19a5977c116c6ad8ee749b57056a8d89dd8b0161f8126893f7398e0e",
       "renderPath": "operations/visual/desktop-_guides_choosing_junk_removal_truck_trailer_hooklift_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_guides_choosing_junk_removal_truck_trailer_hooklift_.jpg"
     },
@@ -446,6 +467,14 @@
             "alt": "Original editorial illustration of furniture, cartons and a clearout checklist",
             "decorative": false,
             "fit": "contain"
+          },
+          {
+            "src": "https://junkremoval-ltd.vercel.app/assets/after-the-holidays-clearout-canada.png",
+            "loaded": true,
+            "altPresent": true,
+            "alt": "Original editorial illustration for After the holidays: a clearout plan for trees, packaging, old gadgets and batteries",
+            "decorative": false,
+            "fit": "cover"
           },
           {
             "src": "https://junkremoval-ltd.vercel.app/assets/plan-a-house-cleanout.png",
@@ -512,6 +541,7 @@
           14,
           14,
           14,
+          14,
           19,
           14,
           14,
@@ -519,14 +549,16 @@
           14
         ]
       },
-      "imageDigest": "410139a2d91361a53d7626af3eebb1e66b7105aed0482e2648599dee3740b733",
+      "imageDigest": "d2d5fa6e76898158089422315d48ab953932115bbba8100bb313974cba507c15",
       "renderPath": "operations/visual/phone-_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/phone-_.jpg"
     },
     {
       "device": "phone",
       "url": "https://junkremoval-ltd.vercel.app/guides/",
-      "errors": [],
+      "errors": [
+        "GUIDE_SEARCH_FAILED"
+      ],
       "checks": {
         "overflow": false,
         "h1": 1,
@@ -538,6 +570,14 @@
             "alt": "",
             "decorative": true,
             "fit": "fill"
+          },
+          {
+            "src": "https://junkremoval-ltd.vercel.app/assets/after-the-holidays-clearout-canada.png",
+            "loaded": true,
+            "altPresent": true,
+            "alt": "Original editorial illustration for After the holidays: a clearout plan for trees, packaging, old gadgets and batteries",
+            "decorative": false,
+            "fit": "cover"
           },
           {
             "src": "https://junkremoval-ltd.vercel.app/assets/plan-a-house-cleanout.png",
@@ -692,10 +732,11 @@
           14,
           14,
           14,
+          14,
           16
         ]
       },
-      "imageDigest": "1232dabd8b1641056bb802d277bb3513528b90f107feb5bb6e84ce8457ebd58c",
+      "imageDigest": "9488c09f44d970088e7e5206ef354f1f7cfb9c64460c1b11b2e041c907395937",
       "renderPath": "operations/visual/phone-_guides_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/phone-_guides_.jpg"
     },
