@@ -1,17 +1,17 @@
 {
   "site": "junkremoval.ltd",
   "role": "supervisor",
-  "observedAt": "2026-12-16T07:14:00.858826+00:00",
+  "observedAt": "2026-12-16T19:12:34.025175+00:00",
   "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49741822222",
-  "observerSourceCommit": "dc17aa0d09ef045ccc1171447adcac335378bd12",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49881429383",
+  "observerSourceCommit": "5d754eb5e41671c78c26174147b48bc2c2862522",
   "actorId": "junkremoval-supervisor",
   "executionProvider": "github",
   "loadedRevision": "junkremoval-supervisor-v1",
   "loadedHash": "2f33d59fd5c7eea9ac7c96d99441408c4ffc70f27baf919843a74956a55a0c62",
   "pageQualityVersion": 1,
-  "checkedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49739632030",
-  "checkedVisualRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49713973076",
+  "checkedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624",
+  "checkedVisualRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49835051344",
   "actualSourceApiDeploymentPublicationChecks": true,
   "status": "held",
   "checks": [
@@ -20,10 +20,10 @@
       "passed": true,
       "detail": {
         "passed": true,
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49739632030",
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624",
         "providerStatus": "completed",
         "conclusion": "success",
-        "head": "d7dbe8667c0c38d67b1740393ad32fada5ce9a09",
+        "head": "684bc62b372b6959e25c6e452cba394715debe71",
         "event": "schedule",
         "workflow": ".github/workflows/source-monitor.yml"
       }
@@ -33,10 +33,10 @@
       "passed": true,
       "detail": {
         "passed": true,
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49713973076",
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49835051344",
         "providerStatus": "completed",
         "conclusion": "success",
-        "head": "365cf44765de7f743fd230d645417eec4a0b543a",
+        "head": "8305ab9e5943f598df63e7aead6486bc67afe7f2",
         "event": "schedule",
         "workflow": ".github/workflows/visual-supervisor.yml"
       }
@@ -67,7 +67,7 @@
       "passed": true,
       "detail": {
         "rolePolicy": "worker.json",
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49739632030"
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624"
       }
     },
     {
@@ -75,14 +75,14 @@
       "passed": true,
       "detail": {
         "rolePolicy": "visual-checker.json",
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49713973076"
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49835051344"
       }
     },
     {
       "id": "worker-native",
       "passed": true,
       "detail": {
-        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49739632030",
+        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624",
         "fresh": true,
         "event": "schedule"
       }
@@ -93,13 +93,6 @@
       "detail": {
         "failedSources": [
           {
-            "url": "https://www2.gov.bc.ca/gov/content/environment/waste-management/hazardous-waste/transporting-hazardous-waste/manifests",
-            "title": "British Columbia hazardous waste manifests",
-            "status": "failed",
-            "attempts": 3,
-            "error": "/usr/lib/python3.14/http/client.py\", line 305, in _read_status\n    raise RemoteDisconnected(\"Remote end closed connection without\"\n                             \" response\")\nhttp.client.RemoteDisconnected: Remote end closed connection without response"
-          },
-          {
             "url": "https://www.gov.scot/publications/duty-care-code-practice-managing-controlled-waste/pages/8/",
             "title": "Scotland controlled waste transfer notes",
             "status": "failed",
@@ -107,14 +100,14 @@
             "error": "l.ltd/operations/fetch-source.py\", line 42, in fetch\n    if response.status!=200:raise ValueError('Source did not return HTTP200')\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Source did not return HTTP200"
           }
         ],
-        "healthySources": 3
+        "healthySources": 4
       }
     },
     {
       "id": "visual",
       "passed": false,
       "detail": {
-        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49713973076",
+        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49835051344",
         "status": "held",
         "renderReviewVerified": false
       }
@@ -150,7 +143,7 @@
       "id": "deployed-public-source",
       "passed": true,
       "detail": {
-        "deploymentSourceCommit": "dc17aa0d09ef045ccc1171447adcac335378bd12",
+        "deploymentSourceCommit": "5d754eb5e41671c78c26174147b48bc2c2862522",
         "comparedInputCount": 63
       }
     },
@@ -158,11 +151,11 @@
       "id": "deployment-source",
       "passed": true,
       "detail": {
-        "actualDeploymentSourceCommit": "dc17aa0d09ef045ccc1171447adcac335378bd12",
-        "checkoutCommit": "dc17aa0d09ef045ccc1171447adcac335378bd12",
+        "actualDeploymentSourceCommit": "5d754eb5e41671c78c26174147b48bc2c2862522",
+        "checkoutCommit": "5d754eb5e41671c78c26174147b48bc2c2862522",
         "actualGitAncestry": true,
-        "deployedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49739632030",
-        "expectedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49739632030"
+        "deployedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624",
+        "expectedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624"
       }
     },
     {
@@ -262,7 +255,7 @@
       "detail": {
         "queue": "operations/source-state.json",
         "pending": 3,
-        "retries": 2
+        "retries": 1
       }
     }
   ],
