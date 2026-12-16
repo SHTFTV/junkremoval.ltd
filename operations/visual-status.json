@@ -1,10 +1,10 @@
 {
   "site": "junkremoval.ltd",
   "role": "visual-checker",
-  "observedAt": "2026-12-16T23:15:28.003Z",
-  "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49929360090",
-  "observerSourceCommit": "1a68f4dece7bf9dd83a69029e4f527be3be2491a",
+  "observedAt": "2026-12-16T23:28:55.794Z",
+  "event": "push",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49931687353",
+  "observerSourceCommit": "f17c513357674eb01835ff8fab6f2027aa738eda",
   "executionProvider": "github",
   "actorId": "junkremoval-visual-checker",
   "loadedRevision": "junkremoval-visual-checker-v1",
@@ -44,6 +44,14 @@
             "alt": "Original editorial illustration of furniture, cartons and a clearout checklist",
             "decorative": false,
             "fit": "contain"
+          },
+          {
+            "src": "https://junkremoval-ltd.vercel.app/assets/storage-locker-clearout-one-visit.jpg",
+            "loaded": true,
+            "altPresent": true,
+            "alt": "Original editorial illustration for How to clear a storage locker in one visit",
+            "decorative": false,
+            "fit": "cover"
           },
           {
             "src": "https://junkremoval-ltd.vercel.app/assets/after-the-holidays-clearout-canada.png",
@@ -119,6 +127,7 @@
           14,
           14,
           14,
+          14,
           19,
           14,
           14,
@@ -126,7 +135,7 @@
           14
         ]
       },
-      "imageDigest": "931f5ec19524bdfe7fa3c0d2be2f94d54b852f66083eef69c91fdf500aa518db",
+      "imageDigest": "1913a27996d863419465df338b4ce4f0278f8609cdb5ec18f2a0447b1a46f9a6",
       "renderPath": "operations/visual/desktop-_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_.jpg"
     },
@@ -147,6 +156,14 @@
             "alt": "",
             "decorative": true,
             "fit": "fill"
+          },
+          {
+            "src": "https://junkremoval-ltd.vercel.app/assets/storage-locker-clearout-one-visit.jpg",
+            "loaded": true,
+            "altPresent": true,
+            "alt": "Original editorial illustration for How to clear a storage locker in one visit",
+            "decorative": false,
+            "fit": "cover"
           },
           {
             "src": "https://junkremoval-ltd.vercel.app/assets/after-the-holidays-clearout-canada.png",
@@ -310,10 +327,11 @@
           14,
           14,
           14,
+          14,
           16
         ]
       },
-      "imageDigest": "1ceff0813a94a62c151b06b5249dcafc71f5c97a66636eeb260f43d35b22ff4e",
+      "imageDigest": "2e9a9160516b585d264c293283977ed992c7536893ae8ddf8748faa8bc3f3f07",
       "renderPath": "operations/visual/desktop-_guides_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_guides_.jpg"
     },
@@ -469,6 +487,14 @@
             "fit": "contain"
           },
           {
+            "src": "https://junkremoval-ltd.vercel.app/assets/storage-locker-clearout-one-visit.jpg",
+            "loaded": true,
+            "altPresent": true,
+            "alt": "Original editorial illustration for How to clear a storage locker in one visit",
+            "decorative": false,
+            "fit": "cover"
+          },
+          {
             "src": "https://junkremoval-ltd.vercel.app/assets/after-the-holidays-clearout-canada.png",
             "loaded": true,
             "altPresent": true,
@@ -542,6 +568,7 @@
           14,
           14,
           14,
+          14,
           19,
           14,
           14,
@@ -549,7 +576,7 @@
           14
         ]
       },
-      "imageDigest": "d2d5fa6e76898158089422315d48ab953932115bbba8100bb313974cba507c15",
+      "imageDigest": "b89fe42cd7bebedf18bffadcf631bc105c6f5be8f0495e21b4689b1fc46c24f7",
       "renderPath": "operations/visual/phone-_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/phone-_.jpg"
     },
@@ -570,6 +597,14 @@
             "alt": "",
             "decorative": true,
             "fit": "fill"
+          },
+          {
+            "src": "https://junkremoval-ltd.vercel.app/assets/storage-locker-clearout-one-visit.jpg",
+            "loaded": true,
+            "altPresent": true,
+            "alt": "Original editorial illustration for How to clear a storage locker in one visit",
+            "decorative": false,
+            "fit": "cover"
           },
           {
             "src": "https://junkremoval-ltd.vercel.app/assets/after-the-holidays-clearout-canada.png",
@@ -733,10 +768,11 @@
           14,
           14,
           14,
+          14,
           16
         ]
       },
-      "imageDigest": "9488c09f44d970088e7e5206ef354f1f7cfb9c64460c1b11b2e041c907395937",
+      "imageDigest": "26653368938e1779bec82f43f491993eca309769f51cdaa4c817e51b57afc46e",
       "renderPath": "operations/visual/phone-_guides_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/phone-_guides_.jpg"
     },
