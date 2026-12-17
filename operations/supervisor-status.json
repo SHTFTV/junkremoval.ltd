@@ -1,17 +1,17 @@
 {
   "site": "junkremoval.ltd",
   "role": "supervisor",
-  "observedAt": "2026-12-16T19:12:34.025175+00:00",
+  "observedAt": "2026-12-17T01:39:16.760035+00:00",
   "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49881429383",
-  "observerSourceCommit": "5d754eb5e41671c78c26174147b48bc2c2862522",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49952466362",
+  "observerSourceCommit": "fa284f866860570bd452e485442a4e03ddb676c2",
   "actorId": "junkremoval-supervisor",
   "executionProvider": "github",
   "loadedRevision": "junkremoval-supervisor-v1",
   "loadedHash": "2f33d59fd5c7eea9ac7c96d99441408c4ffc70f27baf919843a74956a55a0c62",
   "pageQualityVersion": 1,
-  "checkedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624",
-  "checkedVisualRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49835051344",
+  "checkedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49950550773",
+  "checkedVisualRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49931687353",
   "actualSourceApiDeploymentPublicationChecks": true,
   "status": "held",
   "checks": [
@@ -20,24 +20,24 @@
       "passed": true,
       "detail": {
         "passed": true,
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624",
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49950550773",
         "providerStatus": "completed",
         "conclusion": "success",
-        "head": "684bc62b372b6959e25c6e452cba394715debe71",
+        "head": "a512d6c18766a323b96e49eaa3abc18965cec5c2",
         "event": "schedule",
         "workflow": ".github/workflows/source-monitor.yml"
       }
     },
     {
       "id": "visual-provider",
-      "passed": true,
+      "passed": false,
       "detail": {
-        "passed": true,
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49835051344",
+        "passed": false,
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49931687353",
         "providerStatus": "completed",
         "conclusion": "success",
-        "head": "8305ab9e5943f598df63e7aead6486bc67afe7f2",
-        "event": "schedule",
+        "head": "f17c513357674eb01835ff8fab6f2027aa738eda",
+        "event": "push",
         "workflow": ".github/workflows/visual-supervisor.yml"
       }
     },
@@ -59,7 +59,7 @@
       "id": "visual-current-inputs",
       "passed": true,
       "detail": {
-        "comparedInputCount": 41
+        "comparedInputCount": 42
       }
     },
     {
@@ -67,7 +67,7 @@
       "passed": true,
       "detail": {
         "rolePolicy": "worker.json",
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624"
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49950550773"
       }
     },
     {
@@ -75,39 +75,31 @@
       "passed": true,
       "detail": {
         "rolePolicy": "visual-checker.json",
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49835051344"
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49931687353"
       }
     },
     {
       "id": "worker-native",
       "passed": true,
       "detail": {
-        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624",
+        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49950550773",
         "fresh": true,
         "event": "schedule"
       }
     },
     {
       "id": "sources",
-      "passed": false,
+      "passed": true,
       "detail": {
-        "failedSources": [
-          {
-            "url": "https://www.gov.scot/publications/duty-care-code-practice-managing-controlled-waste/pages/8/",
-            "title": "Scotland controlled waste transfer notes",
-            "status": "failed",
-            "attempts": 3,
-            "error": "l.ltd/operations/fetch-source.py\", line 42, in fetch\n    if response.status!=200:raise ValueError('Source did not return HTTP200')\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Source did not return HTTP200"
-          }
-        ],
-        "healthySources": 4
+        "failedSources": [],
+        "healthySources": 5
       }
     },
     {
       "id": "visual",
       "passed": false,
       "detail": {
-        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49835051344",
+        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49931687353",
         "status": "held",
         "renderReviewVerified": false
       }
@@ -143,25 +135,30 @@
       "id": "deployed-public-source",
       "passed": true,
       "detail": {
-        "deploymentSourceCommit": "5d754eb5e41671c78c26174147b48bc2c2862522",
-        "comparedInputCount": 63
+        "deploymentSourceCommit": "fa284f866860570bd452e485442a4e03ddb676c2",
+        "comparedInputCount": 65
       }
     },
     {
       "id": "deployment-source",
       "passed": true,
       "detail": {
-        "actualDeploymentSourceCommit": "5d754eb5e41671c78c26174147b48bc2c2862522",
-        "checkoutCommit": "5d754eb5e41671c78c26174147b48bc2c2862522",
+        "actualDeploymentSourceCommit": "fa284f866860570bd452e485442a4e03ddb676c2",
+        "checkoutCommit": "fa284f866860570bd452e485442a4e03ddb676c2",
         "actualGitAncestry": true,
-        "deployedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624",
-        "expectedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49878444624"
+        "deployedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49950550773",
+        "expectedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/49950550773"
       }
     },
     {
       "id": "actual-editorial-pages",
       "passed": false,
       "detail": [
+        {
+          "url": "https://junkremoval-ltd.vercel.app/guides/storage-locker-clearout-one-visit/",
+          "status": 200,
+          "exactCommittedHtml": false
+        },
         {
           "url": "https://junkremoval-ltd.vercel.app/guides/after-the-holidays-clearout-canada/",
           "status": 200,
@@ -255,7 +252,7 @@
       "detail": {
         "queue": "operations/source-state.json",
         "pending": 3,
-        "retries": 1
+        "retries": 0
       }
     }
   ],
