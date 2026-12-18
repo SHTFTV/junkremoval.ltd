@@ -1,17 +1,17 @@
 {
   "site": "junkremoval.ltd",
   "role": "supervisor",
-  "observedAt": "2026-12-18T01:51:23.454239+00:00",
+  "observedAt": "2026-12-18T08:58:38.404150+00:00",
   "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50204596554",
-  "observerSourceCommit": "b0f893ff9f40ec8ae04fafe8986cfc3e75aab228",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50261597343",
+  "observerSourceCommit": "98d30d5de868bb54f7e1cab56706011f4d2d0c13",
   "actorId": "junkremoval-supervisor",
   "executionProvider": "github",
   "loadedRevision": "junkremoval-supervisor-v1",
   "loadedHash": "2f33d59fd5c7eea9ac7c96d99441408c4ffc70f27baf919843a74956a55a0c62",
   "pageQualityVersion": 1,
-  "checkedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50201633895",
-  "checkedVisualRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50186984801",
+  "checkedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50256403642",
+  "checkedVisualRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50235528351",
   "actualSourceApiDeploymentPublicationChecks": true,
   "status": "held",
   "checks": [
@@ -20,10 +20,10 @@
       "passed": true,
       "detail": {
         "passed": true,
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50201633895",
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50256403642",
         "providerStatus": "completed",
         "conclusion": "success",
-        "head": "128d3a015332815e50d4bce6c46b06d15d0da239",
+        "head": "6cd91fb4d636f12809f85dbe8f3c54f169507c04",
         "event": "schedule",
         "workflow": ".github/workflows/source-monitor.yml"
       }
@@ -33,10 +33,10 @@
       "passed": true,
       "detail": {
         "passed": true,
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50186984801",
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50235528351",
         "providerStatus": "completed",
         "conclusion": "success",
-        "head": "19438cd182995e427091242f9687c6e2f96ae149",
+        "head": "5aab3f2a2cdf6a35a351d220e9d3d6e46f1e7ed4",
         "event": "schedule",
         "workflow": ".github/workflows/visual-supervisor.yml"
       }
@@ -67,7 +67,7 @@
       "passed": true,
       "detail": {
         "rolePolicy": "worker.json",
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50201633895"
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50256403642"
       }
     },
     {
@@ -75,39 +75,31 @@
       "passed": true,
       "detail": {
         "rolePolicy": "visual-checker.json",
-        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50186984801"
+        "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50235528351"
       }
     },
     {
       "id": "worker-native",
       "passed": true,
       "detail": {
-        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50201633895",
+        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50256403642",
         "fresh": true,
         "event": "schedule"
       }
     },
     {
       "id": "sources",
-      "passed": false,
+      "passed": true,
       "detail": {
-        "failedSources": [
-          {
-            "url": "https://www2.gov.bc.ca/gov/content/environment/waste-management/hazardous-waste/transporting-hazardous-waste/manifests",
-            "title": "British Columbia hazardous waste manifests",
-            "status": "failed",
-            "attempts": 3,
-            "error": "/usr/lib/python3.14/http/client.py\", line 305, in _read_status\n    raise RemoteDisconnected(\"Remote end closed connection without\"\n                             \" response\")\nhttp.client.RemoteDisconnected: Remote end closed connection without response"
-          }
-        ],
-        "healthySources": 4
+        "failedSources": [],
+        "healthySources": 5
       }
     },
     {
       "id": "visual",
       "passed": false,
       "detail": {
-        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50186984801",
+        "run": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50235528351",
         "status": "held",
         "renderReviewVerified": false
       }
@@ -143,7 +135,7 @@
       "id": "deployed-public-source",
       "passed": true,
       "detail": {
-        "deploymentSourceCommit": "b0f893ff9f40ec8ae04fafe8986cfc3e75aab228",
+        "deploymentSourceCommit": "98d30d5de868bb54f7e1cab56706011f4d2d0c13",
         "comparedInputCount": 65
       }
     },
@@ -151,11 +143,11 @@
       "id": "deployment-source",
       "passed": true,
       "detail": {
-        "actualDeploymentSourceCommit": "b0f893ff9f40ec8ae04fafe8986cfc3e75aab228",
-        "checkoutCommit": "b0f893ff9f40ec8ae04fafe8986cfc3e75aab228",
+        "actualDeploymentSourceCommit": "98d30d5de868bb54f7e1cab56706011f4d2d0c13",
+        "checkoutCommit": "98d30d5de868bb54f7e1cab56706011f4d2d0c13",
         "actualGitAncestry": true,
-        "deployedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50201633895",
-        "expectedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50201633895"
+        "deployedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50256403642",
+        "expectedWorkerRunRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50256403642"
       }
     },
     {
@@ -260,7 +252,7 @@
       "detail": {
         "queue": "operations/source-state.json",
         "pending": 3,
-        "retries": 1
+        "retries": 0
       }
     }
   ],
