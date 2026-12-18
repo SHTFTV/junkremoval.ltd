@@ -1,10 +1,10 @@
 {
   "site": "junkremoval.ltd",
   "role": "visual-checker",
-  "observedAt": "2026-12-18T05:53:23.213Z",
+  "observedAt": "2026-12-18T13:20:21.193Z",
   "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50235528351",
-  "observerSourceCommit": "5aab3f2a2cdf6a35a351d220e9d3d6e46f1e7ed4",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50303627900",
+  "observerSourceCommit": "25dc00fd5ed1ff4fa89614d42bcbb3f908b6b8e4",
   "executionProvider": "github",
   "actorId": "junkremoval-visual-checker",
   "loadedRevision": "junkremoval-visual-checker-v1",
@@ -135,7 +135,7 @@
           14
         ]
       },
-      "imageDigest": "338b768e3e624a13c97298e1f49c5637b45992ce7ec2b0f0b4a89ee8b36093d6",
+      "imageDigest": "1913a27996d863419465df338b4ce4f0278f8609cdb5ec18f2a0447b1a46f9a6",
       "renderPath": "operations/visual/desktop-_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_.jpg"
     },
@@ -458,7 +458,7 @@
           16
         ]
       },
-      "imageDigest": "41e0581a87f99076ac424bb9af12984d12be2c18886786fab8c8b5d36aaf5280",
+      "imageDigest": "f6982f38bb433e20167641878c05f3d23e802969065dec0cacf80eb2506def50",
       "renderPath": "operations/visual/desktop-_planner_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_planner_.jpg"
     },
