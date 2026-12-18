@@ -1,10 +1,10 @@
 {
   "site": "junkremoval.ltd",
   "role": "visual-checker",
-  "observedAt": "2026-12-18T19:15:31.230Z",
+  "observedAt": "2026-12-18T23:53:10.947Z",
   "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50369127493",
-  "observerSourceCommit": "bc6eae3dbc71f629fddc221e60269fb97a083a6e",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50413679874",
+  "observerSourceCommit": "df9d98bd642d975b43dcbae15165218e4aa15524",
   "executionProvider": "github",
   "actorId": "junkremoval-visual-checker",
   "loadedRevision": "junkremoval-visual-checker-v1",
@@ -426,7 +426,7 @@
           14
         ]
       },
-      "imageDigest": "32408048e708ca739c3395eca42a81568301b42b9f766d8e197747794c9fbab9",
+      "imageDigest": "ddb54e8b19a5977c116c6ad8ee749b57056a8d89dd8b0161f8126893f7398e0e",
       "renderPath": "operations/visual/desktop-_guides_choosing_junk_removal_truck_trailer_hooklift_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_guides_choosing_junk_removal_truck_trailer_hooklift_.jpg"
     },
