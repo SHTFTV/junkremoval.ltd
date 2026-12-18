@@ -1,13 +1,13 @@
 {
   "site": "junkremoval.ltd",
   "scope": "official-source-monitoring-only",
-  "status": "monitoring-complete",
-  "observedAt": "2026-12-18T08:24:14.204913+00:00",
+  "status": "held",
+  "observedAt": "2026-12-18T16:19:34.650519+00:00",
   "event": "schedule",
   "unattended": true,
-  "runId": "50256403642",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50256403642",
-  "sourceCommit": "6cd91fb4d636f12809f85dbe8f3c54f169507c04",
+  "runId": "50336549347",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50336549347",
+  "sourceCommit": "c0854d90a7331dbf9e05b0e1ea8631db7b104590",
   "loadedSotRevision": "2026-11-12.1",
   "loadedSotSha256": "d24baffe3f15c09b4a1e7af8fb861100c12e333dee867c8ea5384be708772bdc",
   "queueRef": "operations/source-state.json",
@@ -41,13 +41,9 @@
     {
       "url": "https://www.gov.scot/publications/duty-care-code-practice-managing-controlled-waste/pages/8/",
       "title": "Scotland controlled waste transfer notes",
-      "status": "passed",
-      "attempts": 1,
-      "httpStatus": 200,
-      "sha256": "f454ef9e7e8527b68d6306aac13545687508bb73953f7e7fcb23a371c10b41c4",
-      "hashAlgorithm": "visible-text-v1",
-      "textCharacters": 2701,
-      "retrievalMode": null
+      "status": "failed",
+      "attempts": 3,
+      "error": "l.ltd/operations/fetch-source.py\", line 42, in fetch\n    if response.status!=200:raise ValueError('Source did not return HTTP200')\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Source did not return HTTP200"
     },
     {
       "url": "https://www.epa.nsw.gov.au/Your-environment/Waste/transporting-waste",
@@ -73,8 +69,8 @@
     }
   ],
   "reviewTasks": 3,
-  "retainedRetries": 0,
-  "nextEligibleAt": null,
+  "retainedRetries": 1,
+  "nextEligibleAt": "2026-12-18T16:49:34.650519+00:00",
   "loadedRoleSotRevision": "junkremoval-worker-v1",
   "loadedRoleSotSha256": "55e620bc8efd51155206dcb2b82e32aa2f0ba1d7d44d08a860a99dfe4f3a0fd6",
   "automaticArticlePublication": false,
