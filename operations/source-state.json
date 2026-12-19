@@ -71,6 +71,9 @@
       "transportVersion": 4
     }
   },
-  "lease": null,
+  "lease": {
+    "runId": "50462653457",
+    "expiresAt": "2026-12-19T08:19:25.655922+00:00"
+  },
   "lastRunAt": "2026-12-19T01:22:39.683032+00:00"
 }
