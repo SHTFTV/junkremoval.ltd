@@ -1,10 +1,10 @@
 {
   "site": "junkremoval.ltd",
   "role": "visual-checker",
-  "observedAt": "2026-12-19T12:45:00.551Z",
-  "event": "schedule",
-  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50488873041",
-  "observerSourceCommit": "b4d521077096634c8b22b0b69e9452591a529070",
+  "observedAt": "2026-12-19T18:24:06.691Z",
+  "event": "push",
+  "runRef": "https://github.com/SHTFTV/junkremoval.ltd/actions/runs/50523139613",
+  "observerSourceCommit": "48c5239a55875e60682e635721f190cf82f26fc3",
   "executionProvider": "github",
   "actorId": "junkremoval-visual-checker",
   "loadedRevision": "junkremoval-visual-checker-v1",
@@ -135,7 +135,7 @@
           14
         ]
       },
-      "imageDigest": "1913a27996d863419465df338b4ce4f0278f8609cdb5ec18f2a0447b1a46f9a6",
+      "imageDigest": "ca6e0c1a6ab7c54ed45927b52450f27d4d1aad6cb184c1fae01474072f2eb235",
       "renderPath": "operations/visual/desktop-_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/desktop-_.jpg"
     },
@@ -576,7 +576,7 @@
           14
         ]
       },
-      "imageDigest": "b89fe42cd7bebedf18bffadcf631bc105c6f5be8f0495e21b4689b1fc46c24f7",
+      "imageDigest": "fb08f4a9529e72a6e2a6ea6053943652f9fdb8fab5221e2c2bfac212dd5e36d9",
       "renderPath": "operations/visual/phone-_.jpg",
       "renderRef": "https://github.com/SHTFTV/junkremoval.ltd/blob/main/operations/visual/phone-_.jpg"
     },
